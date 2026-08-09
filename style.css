@@ -156,3 +156,11 @@ footer {
         grid-template-columns: 1fr 1fr;
     }
 }
+
+.skill-card {
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+}
