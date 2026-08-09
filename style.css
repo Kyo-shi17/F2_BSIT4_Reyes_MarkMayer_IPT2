@@ -185,3 +185,7 @@ form button {
 form button:hover {
     opacity: 0.8;
 }
+
+.contact-box {
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
