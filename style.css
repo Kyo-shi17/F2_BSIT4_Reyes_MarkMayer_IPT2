@@ -156,3 +156,32 @@ footer {
         grid-template-columns: 1fr 1fr;
     }
 }
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: inherit;
+}
+
+form button {
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    background: #00a8c6;
+    color: white;
+    cursor: pointer;
+}
+
+form button:hover {
+    opacity: 0.8;
+}
