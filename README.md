@@ -17,5 +17,5 @@ Contact section.
 - HTML
 - CSS
 - JavaScript
-- React.js
-- Node.js
+- Git
+- Github
