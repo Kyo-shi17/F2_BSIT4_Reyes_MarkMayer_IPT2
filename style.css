@@ -164,3 +164,8 @@ footer {
 .skill-card:hover {
     transform: translateY(-8px);
 }
+
+.skill-card p {
+    color: #666;
+    font-size: 15px;
+}
